@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://use.typekit.net/ucd6vcn.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@1,500;1,700;1,800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&display=swap" rel="stylesheet">
 <style>
 /* Títulos: Capitolina (Adobe Fonts, kit ucd6vcn) com Alegreya como reserva · Textos do site: Poppins */
 :root{color-scheme:light;--terra:#934C27;--cast:#501E00;--cal:#EEE3D3;--creme:#FBF6F0;--ink:#2E1C12;--mute:#6E5848;--line:#E2D4C2;--serif:"capitolina","Alegreya",Georgia,serif;--sans:"Poppins",system-ui,sans-serif;--mono:"Poppins",system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
@@ -380,12 +380,39 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}
 <p class="rv">A tipografia da SOHO reúne três famílias, duas delas de fundições brasileiras: a Capitolina e a Ofelia Display. A Capitolina, serifada, dá movimento aos títulos. A Ofelia Display leva esse gesto aos textos, com formas geométricas e detalhes sutis. A Poppins apoia a comunicação institucional e as informações de consulta.</p>
 </div></section>
 <section class="sec" style="padding-top:clamp(56px,8vw,120px)"><div class="w fonts">
-<article class="font rv"><div class="tsp"><img src="img/logo/cap-spec.png" alt="Capitolina: alfabeto em minúsculas, maiúsculas e números" width="832" height="298"></div>
-<div style="display:grid;gap:12px"><span class="k">Títulos</span><h3>Capitolina Itálica</h3><p>Use em títulos principais, aberturas de capítulo e destaques curtos. Dê espaço ao redor do título para que o desenho das letras apareça.</p><img class="tex2" src="img/logo/cap-ex.png" alt="Exemplo: Cor de terra e A luz dos acabamentos em Capitolina Itálica" width="726" height="320"></div></article>
-<article class="font rv"><div class="tsp"><img src="img/logo/ofe-spec.png" alt="Ofelia Display: alfabeto em minúsculas, maiúsculas e números" width="832" height="298"></div>
-<div style="display:grid;gap:12px"><span class="k">Textos</span><h3>Ofelia Display</h3><p>A fonte dos textos de apresentação, subtítulos e legendas editoriais. Dá continuidade à leitura entre as aberturas e os detalhes de cada página.</p><img class="tex2" src="img/logo/ofe-ex.png" alt="Exemplo de subtítulo e parágrafo em Ofelia Display" width="726" height="318"></div></article>
-<article class="font rv"><div><div class="spec" style="font-family:var(--mono);font-weight:500">Aa</div><div class="chars" style="font-family:var(--mono)">abcdefghijklmnopqrstuvwxyz<br>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>1234567890?!</div></div>
-<div style="display:grid;gap:12px"><span class="k">Consulta</span><h3>Poppins</h3><p>Use em documentos de rotina e informações de consulta, como campos de fichas, filtros, tabelas e formulários. No site e em interfaces digitais, a Poppins também é a fonte dos textos. Nas peças que apresentam a SOHO, a Capitolina conduz os títulos e a Ofelia os textos editoriais.</p><div class="ex"><span class="tag">Ex.</span><dl class="ficha"><dt>Material</dt><dd>Cerâmica</dd><dt>Acabamento</dt><dd>Acetinado</dd><dt>Uso indicado</dt><dd>Parede interna</dd></dl></div></div></article>
+<style>
+.frow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.95fr);gap:clamp(20px,3vw,44px);align-items:center;background:var(--creme);border-left:5px solid var(--terra);border-radius:0 6px 6px 0;padding:clamp(22px,3vw,40px) clamp(20px,3vw,40px) clamp(22px,3vw,40px) clamp(24px,4vw,64px)}
+@media(max-width:1000px){.frow{grid-template-columns:1fr}}
+.frow h3{font-size:clamp(34px,3.4vw,52px);color:var(--terra);margin-bottom:10px}
+.alf{font-size:clamp(14px,1.45vw,22px);line-height:1.4;color:#76695F;white-space:nowrap}@media(max-width:560px){.alf{white-space:normal;overflow-wrap:anywhere}}
+.f-cap{font-family:var(--serif)}.f-cap .r{font-weight:400}.f-cap .b{font-weight:700}.f-cap .i{font-weight:400;font-style:italic}.f-cap .bi{font-weight:700;font-style:italic}
+.f-ofe{font-family:"ofelia-display",var(--sans)}.f-ofe .r{font-weight:300}.f-ofe .b{font-weight:700}.f-ofe .i{font-weight:300;font-style:italic}.f-ofe .bi{font-weight:700;font-style:italic}
+.f-pop{font-family:var(--mono)}.f-pop .r{font-weight:300}.f-pop .b{font-weight:700}.f-pop .i{font-weight:300;font-style:italic}.f-pop .bi{font-weight:700;font-style:italic}
+.frow .ds{font-size:clamp(15px,1.2vw,17px);line-height:1.6;color:var(--ink)}
+.exc{position:relative;background:#fff;border:1px solid #CFC6BC;border-radius:10px;margin-left:22px}
+.exc .tg{position:absolute;left:-22px;top:-10px;background:var(--terra);color:#fff;font:400 18px var(--sans);padding:8px 10px;border-radius:3px}
+.exc .bd{padding:22px 26px 18px 40px;display:grid;gap:10px}
+.exc .ft{border-top:1px solid #CFC6BC;padding:10px 26px 12px 26px;font:400 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#6E6E6E}
+.exc .t1{font:italic 700 clamp(24px,2.2vw,32px)/1.1 var(--serif);color:var(--terra);padding-bottom:10px;border-bottom:1px solid #CFC6BC}
+.exc .t2x{font:italic 700 clamp(24px,2.2vw,32px)/1.1 var(--serif);color:var(--terra)}
+.exc .lb{font-family:"ofelia-display",var(--sans);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terra);font-size:15px}
+.exc .ofe{font-family:"ofelia-display",var(--sans);font-weight:300;font-size:15px;line-height:1.45}
+.exc table{border-collapse:collapse;font:400 14px var(--mono);width:100%}.exc td{padding:7px 0;border-top:1px solid #E0D8CF}.exc td:first-child{font-weight:500}
+.exc .pt{font:600 17px var(--mono);color:var(--terra)}
+.oimg{display:none}.no-ofe .f-ofe-live{display:none}.no-ofe .oimg{display:block}
+.oimg img{width:100%;height:auto}
+</style>
+<p class="lead rv" style="margin:0 0 12px">No site e em interfaces digitais, os textos são em Poppins. A Capitolina conduz os títulos.</p>
+<article class="frow rv"><div><h3 style="font-family:var(--serif);font-style:italic;font-weight:700">Capitolina</h3><div class="f-cap"><p class="alf"><span class="r">abcdef</span><span class="b">ghijklmn</span><span class="i">opqrst</span><span class="bi">uvwxyz</span><br><span class="r">ABCDEF</span><span class="b">GHIJKLMN</span><span class="i">OPQRST</span><span class="bi">UVWXYZ</span><br><span class="r">1234</span><span class="b">56</span><span class="i">7890</span><span class="bi">?!</span></p></div></div>
+<p class="ds">Use a Capitolina em títulos principais, aberturas de capítulo e destaques curtos. Dê espaço ao redor do título para que o desenho das letras apareça.</p>
+<div class="exc"><span class="tg">Ex.</span><div class="bd"><p class="t1">Cor de terra</p><p class="t2x">A luz dos<br>acabamentos</p></div><div class="ft">Capitolina itálica · uma e duas linhas</div></div></article>
+<article class="frow rv" id="rofe"><div><div class="f-ofe-live"><h3 style="font-family:'ofelia-display',var(--sans);font-style:normal;font-weight:400">Ofelia Display</h3><div class="f-ofe"><p class="alf"><span class="r">abcdef</span><span class="b">ghijklmn</span><span class="i">opqrst</span><span class="bi">uvwxyz</span><br><span class="r">ABCDEF</span><span class="b">GHIJKLMN</span><span class="i">OPQRST</span><span class="bi">UVWXYZ</span><br><span class="r">1234</span><span class="b">56</span><span class="i">7890</span><span class="bi">?!</span></p></div></div><div class="oimg"><img src="img/logo/ofe-spec.png" alt="Ofelia Display: alfabeto em minúsculas, maiúsculas e números" width="832" height="298"></div></div>
+<p class="ds">A Ofelia Display é a fonte dos textos de apresentação, subtítulos e legendas editoriais. Ela dá continuidade à leitura entre as aberturas e os detalhes de cada página.</p>
+<div class="exc f-ofe-live"><span class="tg">Ex.</span><div class="bd"><p class="lb">Reconhecimento</p><p class="ofe">Terracota, Castanho e Cal formam a base cromática da SOHO. Use essa combinação na comunicação institucional, em documentos e em assinaturas.</p></div><div class="ft">Ofelia Display · subtítulo, parágrafo e legenda</div></div>
+<div class="oimg"><img src="img/logo/ofe-ex.png" alt="Exemplo de subtítulo e parágrafo em Ofelia Display" width="726" height="318"></div></article>
+<article class="frow rv"><div><h3 style="font-family:var(--mono);font-style:normal;font-weight:400">Poppins</h3><div class="f-pop"><p class="alf"><span class="r">abcdef</span><span class="b">ghijklmn</span><span class="i">opqrst</span><span class="bi">uvwxyz</span><br><span class="r">ABCDEF</span><span class="b">GHIJKLMN</span><span class="i">OPQRST</span><span class="bi">UVWXYZ</span><br><span class="r">1234</span><span class="b">56</span><span class="i">7890</span><span class="bi">?!</span></p></div></div>
+<p class="ds">Use a Poppins em documentos de rotina e informações de consulta, como campos de fichas, filtros, tabelas e formulários. No site e em interfaces digitais, ela também é a fonte dos textos. Nas peças que apresentam a SOHO, a Capitolina conduz os títulos e a Ofelia os textos editoriais.</p>
+<div class="exc"><span class="tg">Ex.</span><div class="bd"><p class="pt">Revestimento cerâmico</p><table><tr><td>Material</td><td>Cerâmica</td></tr><tr><td>Acabamento</td><td>Acetinado</td></tr><tr><td>Uso indicado</td><td>Parede interna</td></tr></table></div><div class="ft">Poppins · ficha de amostra</div></div></article>
 <div class="type-play rv"><span style="font:600 13px var(--mono);color:#C3A77B">Teste um título</span><div contenteditable="true" spellcheck="false" aria-label="Escreva um título para testar">Para uma casa clara, mas não fria.</div><p>Clique no texto e escreva. Os títulos da SOHO são curtos, em itálico e com espaço ao redor.</p></div>
 </div></section>
 </main>
@@ -583,6 +610,8 @@ $('kw').innerHTML=KW.map((w,i)=>`<article class="card rv" style="--d:${(i%4)*.07
 
 $('mins').innerHTML=[['logo-h','Horizontal','85','30',1195/453],['logo-v','Vertical','57','20',850/866],['sim','Símbolo','43','15',1]].map(([s,n,px,mm,r],i)=>`<div class="rv" style="--d:${i*.1}s"><span style="font:600 13px var(--mono);color:var(--terra)">${n}</span><svg style="width:${px}px;height:${Math.round(px/r)}px"><use href="#${s}"/></svg><b>${px} px <small>na tela</small></b><b>${mm} mm <small>no impresso</small></b></div>`).join('');
 
+const ofe=()=>{try{return[...document.fonts].some(f=>f.family.replace(/["']/g,'').toLowerCase().startsWith('ofelia'))}catch(_){return false}};
+const setOfe=()=>$('rofe').classList.toggle('no-ofe',!ofe());setOfe();try{document.fonts.ready.then(setOfe);document.fonts.addEventListener('loadingdone',setOfe)}catch(_){}
 const GT=[['grid-completo','Completo'],['grid-s','S'],['grid-o','O'],['grid-h','H'],['grid-endosso','Endosso'],['grid-vertical','Vertical']];
 $('gtabs').innerHTML=GT.map(([f,n],i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-f="${f}">${n}</button>`).join('');
 $('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('gtabs').children)x.setAttribute('aria-selected',x===b);const im=$('gimg');im.style.opacity=0;setTimeout(()=>{im.src='img/logo/'+b.dataset.f+'.png';im.onload=()=>im.style.opacity=1},200)});
