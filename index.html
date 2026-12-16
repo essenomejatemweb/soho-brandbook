@@ -574,13 +574,18 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}
 .file b{font:italic 700 28px/1.1 var(--serif);color:#fff}
 .file span{font-size:15px;color:#D9C4AE}
 .file em{margin-top:8px;font:500 13px var(--mono);font-style:normal;color:var(--cal);opacity:.75}
+.file svg:has(use[href="#logo-h"]){width:150px}
+.file small{position:absolute;top:28px;right:28px;font:500 13px var(--mono);color:#C3A77B;opacity:.8}
+.file .go{font:500 13px var(--mono);font-style:normal;color:#DFA40B;margin-top:6px;transition:transform .3s var(--ease)}
+.file:hover .go{transform:translateX(4px)}
+.file.soon{opacity:.55}.file.soon .go{color:#C3A77B}
 .note{margin-top:18px;font-size:14px;color:#CDB59C}
 </style>
 <section class="sec arq"><div class="w">
 <small class="rv" style="font:500 14px var(--mono);opacity:.85">Downloads</small><h1 class="rv">Arquivos da marca</h1>
 <p class="lead rv" style="color:#E7D6C3">Todos os arquivos oficiais ficam numa pasta compartilhada. Cada link abre a pasta do tipo de arquivo, com versões para tela (RGB) e para impressão (CMYK).</p>
 <div class="files" id="files"></div>
-<p class="note">Os links das pastas serão ativados na publicação final.</p>
+<p class="note">Os links abrem as pastas no Dropbox, sem precisar de conta: dá para visualizar e baixar cada arquivo ou a pasta inteira (em .zip).</p>
 </div></section>
 </main>
 
@@ -651,7 +656,7 @@ $('exs').innerHTML=EX.map(([h,pc,pal,ch,lg,tv,im])=>`<section class="exb"><div c
 <div class="rv"><dt>Tom de voz</dt><dd>${tv}</dd></div></dl></div>
 <div class="exi">${im.map(([f,a,wd],i)=>`<div class="ph rv ${wd?'wide':''}" style="--d:${i*.08}s"><img src="img/${f}" alt="${a}"></div>`).join('')}<p class="cap2">Simulação de aplicação</p></div></div></section>`).join('');
 
-$('files').innerHTML=[['Marca','Horizontal e vertical, em cor, preto e branco','SVG · PNG · PDF · AI · EPS · JPG','logo-h'],['Símbolo','Cobogó e os módulos vazados','SVG · PNG · PDF · AI · EPS · JPG','sim'],['Textura','Padrões preenchido, em linha e inversão dos vazios','SVG · PNG · PDF · AI · EPS · JPG','sim1'],['Cores','Paleta completa, RGB e CMYK','ASE · AI · PDF','sim2'],['Uniforme','Ficha de confecção e artes da camisa','AI · PDF · SVG · PNG','sim1'],['Manual da marca','Brand book completo','PDF','sim']].map(([n,d,f,s],i)=>`<a class="file rv" style="--d:${(i%3)*.08}s" href="#arquivos"><svg><use href="#${s}"/></svg><b>${n}</b><span>${d}</span><em>${f}</em></a>`).join('');
+$('files').innerHTML=[["01", "Marca", "Horizontal e vertical, em cor, preto e branco", "SVG · PNG · PDF · AI · EPS · JPG", "logo-h", "https://www.dropbox.com/scl/fo/0t73llozc4xymbhernh4f/AEzWTJB7t5HUNvgzVpEvozg?rlkey=7fr4dvxhpttkcjjdntw5546ri&dl=0", 0], ["02", "Símbolo", "Cobogó e as versões V1 e V2, em cor, preto e branco", "SVG · PNG · PDF · AI · EPS · JPG", "sim", "https://www.dropbox.com/scl/fo/5wg7wv7bdss14xcmfljhr/AE3Vr_l0smsMDZJRuv9vuWE?rlkey=424mdny4vt5ozcp6r1gk65htt&dl=0", 0], ["03", "Textura", "Padrões preenchido, em linha e inversão dos vazios", "SVG · PNG · PDF · AI · EPS · JPG", "sim1", "https://www.dropbox.com/scl/fo/haokrxvtewjxpqxo7y4zh/AMrfdnF_HaOLhcorDixrszI?rlkey=dflz00zsqczl6ykk4r55cgtbq&dl=0", 0], ["04", "Cores", "Paleta completa, em RGB e CMYK", "ASE · AI · PDF", "sim2", "https://www.dropbox.com/scl/fo/drt27b5fb7x1gq02ea2r3/AIb5e0xeoKV5gnB6hjs-goY?rlkey=eg2y3f1umlo5gnt2wjlo9idi8&dl=0", 0], ["05", "Fontes", "Capitolina, Ofelia Display e Poppins", "OTF · TTF", "sim", "https://www.dropbox.com/scl/fo/mwbzs2nbo7zvw2z9tv78z/AKfPxqDLI-OtE0a58rY4x6Q?rlkey=fujv04lv8ug7fwxqvdq71rqgk&dl=0", 0], ["06", "Papelaria", "Cartão, papel timbrado e demais peças", "Em preparação", "sim1", "https://www.dropbox.com/scl/fo/oa347o0uako0iufqoesb0/AFPllOQFHY2SztjWXkjT3Qs?rlkey=fqlqiot8qyufyeo2mlx18y1ch&dl=0", 1], ["07", "Uniforme", "Ficha de confecção e artes da camisa", "AI · PDF · SVG · PNG · EPS", "sim2", "https://www.dropbox.com/scl/fo/zw6xxp538stkl2p0idqlf/AJ4V1xeVA4r_CEYTEVb3L08?rlkey=nxd88v7uggbwz6kdta0l8q6t4&dl=0", 0], ["08", "Manual da marca", "Brand book completo", "PDF", "sim", "https://www.dropbox.com/scl/fo/3j0io7rkk8aeog6m4imga/AGT_YsAyx3LHkJOPUb7jcBY?rlkey=ibuysgs1keffivtewctw9s1rm&dl=0", 0], ["09", "Filme-manifesto", "Versão final, 1 min 19 s", "MP4", "sim1", "https://www.dropbox.com/scl/fo/uckhsj4un8dginmtjcw7j/AM3raERUJE_SN5QD2xXC2V4?rlkey=yb0czfbn1u122ba5d716ucn8u&dl=0", 0]].map(([k,n,d,f,s,u,soon],i)=>`<a class="file rv${soon?' soon':''}" style="--d:${(i%3)*.08}s" href="${u}" target="_blank" rel="noopener"><svg><use href="#${s}"/></svg><small>${k}</small><b>${n}</b><span>${d}</span><em>${f}</em><i class="go">${soon?'Em breve':'Abrir pasta ↗'}</i></a>`).join('');
 
 document.addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;
  const done=()=>{b.textContent='Copiado';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1400)};
